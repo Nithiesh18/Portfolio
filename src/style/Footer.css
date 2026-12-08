@@ -1,0 +1,30 @@
+.footer{
+    background-color: black;
+    height: 30vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer img{
+    height: 100px;
+    width: 100px;
+}
+.footer-content{
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.footer-content h3{
+    color: aliceblue;
+    padding: 3px;
+}
+.footer-content h4{
+    color: aliceblue;
+    padding: 5px;
+}
+.footer-content i{
+    margin-left: 10px;
+}
